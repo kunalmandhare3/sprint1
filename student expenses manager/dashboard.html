@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | Student Expense Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body class="dashboard-page">
+
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <div class="logo-icon">
+                ₹
+            </div>
+
+            <div>
+                <h2>Expense</h2>
+                <span>Manager</span>
+            </div>
+
+        </div>
+
+
+        <div class="menu-title">
+            MAIN MENU
+        </div>
+
+
+        <nav class="sidebar-menu">
+
+            <a href="dashboard.html" class="active">
+                <span>▣</span>
+                Dashboard
+            </a>
+
+            <a href="add_expenses.html">
+                <span>＋</span>
+                Add Expense
+            </a>
+
+            <a href="expenses.html">
+                <span>☷</span>
+                Expense History
+            </a>
+
+            <a href="contact.html">
+                <span>✉</span>
+                Contact Us
+            </a>
+
+            <a href="ai-chat.html">
+                <span>🤖</span>
+                AI Assistant
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="index.html">
+                <span>↪</span>
+                Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="dashboard-main">
+
+
+        <!-- HEADER -->
+
+        <div class="dashboard-header">
+
+            <div>
+
+                <p>Student Expense Management</p>
+
+                <h1>
+                    Dashboard
+                </h1>
+
+                <span>
+                    Welcome back! Here's your financial overview.
+                </span>
+
+            </div>
+
+
+            <a href="add_expenses.html" class="dashboard-add-btn">
+                + Add Expense
+            </a>
+
+        </div>
+
+
+
+        <!-- SUMMARY CARDS -->
+
+        <div class="dashboard-cards">
+
+
+            <div class="dashboard-card">
+
+                <div class="card-top">
+
+                    <div class="card-icon blue">
+                        ₹
+                    </div>
+
+                    <span class="card-label">
+                        TOTAL EXPENSES
+                    </span>
+
+                </div>
+
+                <h2>
+                    ₹15,250
+                </h2>
+
+                <p>
+                    Total spending recorded
+                </p>
+
+            </div>
+
+
+
+            <div class="dashboard-card">
+
+                <div class="card-top">
+
+                    <div class="card-icon green">
+                        📅
+                    </div>
+
+                    <span class="card-label">
+                        THIS MONTH
+                    </span>
+
+                </div>
+
+                <h2>
+                    ₹5,450
+                </h2>
+
+                <p class="positive">
+                    ↓ 12% from last month
+                </p>
+
+            </div>
+
+
+
+            <div class="dashboard-card">
+
+                <div class="card-top">
+
+                    <div class="card-icon purple">
+                        ☷
+                    </div>
+
+                    <span class="card-label">
+                        TRANSACTIONS
+                    </span>
+
+                </div>
+
+                <h2>
+                    24
+                </h2>
+
+                <p>
+                    Expenses recorded
+                </p>
+
+            </div>
+
+
+
+            <div class="dashboard-card">
+
+                <div class="card-top">
+
+                    <div class="card-icon orange">
+                        🍔
+                    </div>
+
+                    <span class="card-label">
+                        TOP CATEGORY
+                    </span>
+
+                </div>
+
+                <h2>
+                    Food
+                </h2>
+
+                <p>
+                    Highest spending category
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- AI INSIGHT -->
+
+        <div class="ai-insight-card">
+
+
+            <div class="ai-insight-icon">
+                🤖
+            </div>
+
+
+            <div class="ai-insight-content">
+
+                <div class="ai-insight-title">
+
+                    <h2>
+                        AI Expense Insight
+                    </h2>
+
+                    <span>
+                        ● AI Assistant
+                    </span>
+
+                </div>
+
+
+                <p>
+                    Your food expenses are currently your highest
+                    spending category. Based on your recent expenses,
+                    try reducing food spending by <strong>₹500</strong>
+                    this month to improve your savings.
+                </p>
+
+
+                <div class="ai-suggestions">
+
+                    <span>💡 Save ₹500 this month</span>
+
+                    <span>📊 Review Food expenses</span>
+
+                    <span>🎯 Set a monthly budget</span>
+
+                </div>
+
+            </div>
+
+
+            <a href="ai-chat.html" class="ai-chat-button">
+                Ask AI →
+            </a>
+
+
+        </div>
+
+
+
+        <!-- TWO COLUMN AREA -->
+
+        <div class="dashboard-grid">
+
+
+            <!-- RECENT EXPENSES -->
+
+            <div class="dashboard-box">
+
+                <div class="box-header">
+
+                    <div>
+
+                        <h2>
+                            Recent Expenses
+                        </h2>
+
+                        <p>
+                            Your latest transactions
+                        </p>
+
+                    </div>
+
+                    <a href="expenses.html">
+                        View All
+                    </a>
+
+                </div>
+
+
+                <div class="expense-list">
+
+
+                    <div class="expense-row">
+
+                        <div class="expense-category food">
+                            🍔
+                        </div>
+
+                        <div class="expense-details">
+
+                            <strong>
+                                Lunch
+                            </strong>
+
+                            <span>
+                                Food • 18 Aug 2026
+                            </span>
+
+                        </div>
+
+                        <strong class="expense-amount">
+                            -₹250
+                        </strong>
+
+                    </div>
+
+
+
+                    <div class="expense-row">
+
+                        <div class="expense-category travel">
+                            🚌
+                        </div>
+
+                        <div class="expense-details">
+
+                            <strong>
+                                Bus Pass
+                            </strong>
+
+                            <span>
+                                Travel • 17 Aug 2026
+                            </span>
+
+                        </div>
+
+                        <strong class="expense-amount">
+                            -₹500
+                        </strong>
+
+                    </div>
+
+
+
+                    <div class="expense-row">
+
+                        <div class="expense-category education">
+                            📚
+                        </div>
+
+                        <div class="expense-details">
+
+                            <strong>
+                                Books
+                            </strong>
+
+                            <span>
+                                Education • 16 Aug 2026
+                            </span>
+
+                        </div>
+
+                        <strong class="expense-amount">
+                            -₹800
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- SPENDING OVERVIEW -->
+
+            <div class="dashboard-box">
+
+                <div class="box-header">
+
+                    <div>
+
+                        <h2>
+                            Spending Overview
+                        </h2>
+
+                        <p>
+                            Expense distribution
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="budget-item">
+
+                    <div class="budget-header">
+
+                        <span>🍔 Food</span>
+
+                        <strong>₹6,250</strong>
+
+                    </div>
+
+                    <div class="progress">
+                        <div class="progress-bar food-bar"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="budget-item">
+
+                    <div class="budget-header">
+
+                        <span>🚌 Travel</span>
+
+                        <strong>₹3,200</strong>
+
+                    </div>
+
+                    <div class="progress">
+                        <div class="progress-bar travel-bar"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="budget-item">
+
+                    <div class="budget-header">
+
+                        <span>📚 Education</span>
+
+                        <strong>₹2,800</strong>
+
+                    </div>
+
+                    <div class="progress">
+                        <div class="progress-bar education-bar"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="budget-item">
+
+                    <div class="budget-header">
+
+                        <span>🛍 Shopping</span>
+
+                        <strong>₹3,000</strong>
+
+                    </div>
+
+                    <div class="progress">
+                        <div class="progress-bar shopping-bar"></div>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- QUICK ACTIONS -->
+
+        <div class="quick-actions">
+
+            <h2>
+                Quick Actions
+            </h2>
+
+
+            <div class="quick-action-grid">
+
+                <a href="add_expenses.html">
+
+                    <span>＋</span>
+
+                    <strong>Add Expense</strong>
+
+                    <small>
+                        Record a new expense
+                    </small>
+
+                </a>
+
+
+                <a href="expenses.html">
+
+                    <span>☷</span>
+
+                    <strong>View History</strong>
+
+                    <small>
+                        Check all transactions
+                    </small>
+
+                </a>
+
+
+                <a href="ai-chat.html">
+
+                    <span>🤖</span>
+
+                    <strong>Ask AI</strong>
+
+                    <small>
+                        Get spending advice
+                    </small>
+
+                </a>
+
+
+                <a href="contact.html">
+
+                    <span>✉</span>
+
+                    <strong>Contact Us</strong>
+
+                    <small>
+                        Need help?
+                    </small>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+
+        <footer class="dashboard-footer">
+
+            © 2026 Student Expense Management System
+
+        </footer>
+
+
+    </main>
+
+
+</body>
+
+</html>

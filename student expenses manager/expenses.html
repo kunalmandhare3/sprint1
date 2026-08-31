@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Expense History | Student Expense Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body class="expenses-page">
+
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <div class="logo-icon">
+                ₹
+            </div>
+
+            <div>
+                <h2>Expense</h2>
+                <span>Manager</span>
+            </div>
+
+        </div>
+
+
+        <div class="menu-title">
+            MAIN MENU
+        </div>
+
+
+        <nav class="sidebar-menu">
+
+            <a href="dashboard.html">
+                <span>▣</span>
+                Dashboard
+            </a>
+
+            <a href="add_expenses.html">
+                <span>＋</span>
+                Add Expense
+            </a>
+
+            <a href="expenses.html" class="active">
+                <span>☷</span>
+                Expense History
+            </a>
+
+            <a href="contact.html">
+                <span>✉</span>
+                Contact Us
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="index.html">
+                <span>↪</span>
+                Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="expenses-main">
+
+
+        <!-- HEADER -->
+
+        <div class="expenses-header">
+
+            <div>
+
+                <p>
+                    Student Expense Management
+                </p>
+
+                <h1>
+                    Expense History
+                </h1>
+
+            </div>
+
+
+            <a
+                href="add_expenses.html"
+                class="add-expense-btn"
+            >
+                + Add Expense
+            </a>
+
+        </div>
+
+
+
+        <!-- SUMMARY -->
+
+        <div class="expense-summary">
+
+
+            <div class="summary-box">
+
+                <div class="summary-icon summary-blue">
+                    ₹
+                </div>
+
+                <div>
+
+                    <span>
+                        Total Expenses
+                    </span>
+
+                    <h2>
+                        ₹15,250
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="summary-box">
+
+                <div class="summary-icon summary-green">
+                    ✓
+                </div>
+
+                <div>
+
+                    <span>
+                        Completed
+                    </span>
+
+                    <h2>
+                        22
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="summary-box">
+
+                <div class="summary-icon summary-orange">
+                    ⏳
+                </div>
+
+                <div>
+
+                    <span>
+                        Pending
+                    </span>
+
+                    <h2>
+                        2
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- HISTORY -->
+
+        <div class="history-card">
+
+
+            <div class="history-card-header">
+
+                <div>
+
+                    <h2>
+                        Recent Expenses
+                    </h2>
+
+                    <p>
+                        View your recorded expenses
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="expenses-table-container">
+
+                <table class="expenses-table">
+
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Date
+                            </th>
+
+                            <th>
+                                Category
+                            </th>
+
+                            <th>
+                                Description
+                            </th>
+
+                            <th>
+                                Amount
+                            </th>
+
+                            <th>
+                                Status
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+
+                    <tbody>
+
+
+                        <!-- FOOD -->
+
+                        <tr>
+
+                            <td>
+                                18 Aug 2026
+                            </td>
+
+                            <td>
+
+                                <div class="history-category">
+
+                                    <div class="history-category-icon history-food">
+                                        🍔
+                                    </div>
+
+                                    Food
+
+                                </div>
+
+                            </td>
+
+                            <td>
+                                Lunch
+                            </td>
+
+                            <td class="expense-amount">
+                                ₹250
+                            </td>
+
+                            <td>
+
+                                <span class="history-status history-completed">
+                                    Completed
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- TRAVEL -->
+
+                        <tr>
+
+                            <td>
+                                17 Aug 2026
+                            </td>
+
+                            <td>
+
+                                <div class="history-category">
+
+                                    <div class="history-category-icon history-travel">
+                                        🚌
+                                    </div>
+
+                                    Travel
+
+                                </div>
+
+                            </td>
+
+                            <td>
+                                Bus Pass
+                            </td>
+
+                            <td class="expense-amount">
+                                ₹500
+                            </td>
+
+                            <td>
+
+                                <span class="history-status history-completed">
+                                    Completed
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- EDUCATION -->
+
+                        <tr>
+
+                            <td>
+                                16 Aug 2026
+                            </td>
+
+                            <td>
+
+                                <div class="history-category">
+
+                                    <div class="history-category-icon history-education">
+                                        📚
+                                    </div>
+
+                                    Education
+
+                                </div>
+
+                            </td>
+
+                            <td>
+                                Books
+                            </td>
+
+                            <td class="expense-amount">
+                                ₹800
+                            </td>
+
+                            <td>
+
+                                <span class="history-status history-pending">
+                                    Pending
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+
+            <!-- INFORMATION -->
+
+            <div class="history-footer-box">
+
+                💡 <strong>Tip:</strong>
+                Regularly checking your expense history
+                can help you understand your spending
+                habits and stay within your budget.
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- FOOTER -->
+
+        <footer class="expenses-footer">
+
+            <span>
+                © 2026 Student Expense Management System
+            </span>
+
+            <a href="contact.html">
+                Contact Us
+            </a>
+
+        </footer>
+
+
+    </main>
+
+
+</body>
+
+</html>
